@@ -1,0 +1,14 @@
+package com.blogapp.entities;
+
+public class TestClass {
+
+	public static void main(String[] args) {
+		
+		User user = new User();
+		user.setName("Josen");
+		user.setAge(22);
+		
+		System.out.println(user.getName() + " is " + user.getAge() + " years old.");
+
+	}
+}

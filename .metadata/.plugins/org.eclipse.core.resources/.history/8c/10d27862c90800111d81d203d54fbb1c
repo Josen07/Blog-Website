@@ -1,0 +1,5 @@
+package com.blogapp.serviceimpl;
+
+public class UserServiceImpl {
+
+}
